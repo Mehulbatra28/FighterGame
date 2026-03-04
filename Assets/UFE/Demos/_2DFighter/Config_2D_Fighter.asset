@@ -44,21 +44,21 @@ MonoBehaviour:
       y:
         _serializedValue: 0
       z:
-        _serializedValue: 0
+        _serializedValue: -17179869184
     rotation:
       x:
-        _serializedValue: 0
+        _serializedValue: -386547056640
       y:
         _serializedValue: 0
       z:
         _serializedValue: 0
     scale:
       x:
-        _serializedValue: 4294967296
+        _serializedValue: 42949672960
       y:
-        _serializedValue: 4294967296
+        _serializedValue: 42949672960
       z:
-        _serializedValue: 4294967296
+        _serializedValue: 42949672960
   gameName: 2D Fighter Example
   gameplayType: 0
   selectedLanguage:
@@ -173,8 +173,8 @@ MonoBehaviour:
           possibleStagesIndexes: 00000000
         showOpponentsInEditor: 1
       showStoryInEditor: 1
-    selectableCharactersInStoryMode: 01000000000000000200000003000000040000000500000006000000
-    selectableCharactersInVersusMode: 00000000010000000200000003000000040000000500000006000000
+    selectableCharactersInStoryMode: 0100000000000000020000000300000004000000050000000600000006000000
+    selectableCharactersInVersusMode: 0000000001000000020000000300000004000000050000000600000006000000
     characterStories:
       _keys: 000000000100000002000000030000000400000005000000
       _values:
@@ -1254,6 +1254,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 54057043117984643925ed339c232c0d, type: 2}
   - {fileID: 11400000, guid: ac6ffbd93fffdbb47a2a75f1f84ecd37, type: 2}
   - {fileID: 11400000, guid: 5d6dc227d62e62a40af291dbbd4c5276, type: 2}
+  - {fileID: 11400000, guid: 41d0bc4b94f6f1d45b35cb50bf532e80, type: 2}
   teamModes:
   - modeName: Tag Battle (DBZF\Marvel) - 2D 3v3 Tag Team
     teams:

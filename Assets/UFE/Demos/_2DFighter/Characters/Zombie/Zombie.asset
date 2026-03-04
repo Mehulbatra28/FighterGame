@@ -12,15 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: -81809874, guid: 290947d1480294243a72173919bf47d1, type: 3}
   m_Name: Zombie
   m_EditorClassIdentifier: 
-  guid: 
+  guid: 41d0bc4b94f6f1d45b35cb50bf532e80
   fileId: 11400000
   version: 
   gameplayType: 0
-  profilePictureSmall: {fileID: 0}
+  profilePictureSmall: {fileID: 2800000, guid: c4478de15581afe4db1bbcc190a08374, type: 3}
   usePicAsIcon: 1
-  profilePictureBig: {fileID: 0}
-  characterName: 
-  gender: 0
+  profilePictureBig: {fileID: 2800000, guid: c9a28b61084f217429e5411f01c35483, type: 3}
+  characterName: Zombie
+  gender: 1
   characterDescription: 
   selectionAnimation: {fileID: 0}
   selectionSound: {fileID: 0}
@@ -28,10 +28,10 @@ MonoBehaviour:
   height:
     _serializedValue: 0
   age: 0
-  bloodType: 
+  bloodType: Unknown
   lifePoints: 1000
   characterPrefabStorage: 0
-  characterPrefab: {fileID: 0}
+  characterPrefab: {fileID: 267964290643329472, guid: fee191ee8deb40740bd191f545930066, type: 3}
   prefabResourcePath: 
   alternativeCostumes: []
   initialRotation:
@@ -45,11 +45,11 @@ MonoBehaviour:
       _serializedValue: 3037000499
   initialScale:
     x:
-      _serializedValue: 4294967296
+      _serializedValue: 17179869184
     y:
-      _serializedValue: 4294967296
+      _serializedValue: 17179869184
     z:
-      _serializedValue: 4294967296
+      _serializedValue: 17179869184
   physics:
     physicsOverride: 0
     _moveForwardSpeed:
@@ -142,13 +142,18 @@ MonoBehaviour:
     _serializedValue: 1288490188
   possibleAirMoves: 1
   _blendingTime:
-    _serializedValue: 429496729
-  animationType: 0
-  avatar: {fileID: 0}
+    _serializedValue: 429496736
+  animationType: 1
+  avatar: {fileID: 9000000, guid: 1d029902c85d32c4c93792b31f3cffc3, type: 3}
   useScaleFlip: 0
   applyRootMotion: 0
   animationFlow: 0
   useAnimationMaps: 0
   normalizeAnimationFrames: 0
-  moveSetReferences: []
-  aiInstructionsSet: []
+  moveSetReferences:
+  - storageType: 0
+    reference: {fileID: 11400000, guid: 1a405c6ca703f4d40a37efcdf58296b2, type: 2}
+    resourcePath: 
+  aiInstructionsSet:
+  - aiInfo: {fileID: 11400000, guid: 50d4630698994bd45b6f19bf649b3a90, type: 2}
+    behavior: 0
