@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -81809874, guid: 290947d1480294243a72173919bf47d1, type: 3}
+  m_Name: Girl
+  m_EditorClassIdentifier: 
+  guid: 992cfc71c251e354d801764776d0835f
+  fileId: 11400000
+  version: 
+  gameplayType: 0
+  profilePictureSmall: {fileID: 2800000, guid: 3e0aeb5fa69e01049ba02576d02e7714, type: 3}
+  usePicAsIcon: 1
+  profilePictureBig: {fileID: 2800000, guid: 2b393ed47da31714c84b0a8bdb547a61, type: 3}
+  characterName: Beauti
+  gender: 0
+  characterDescription: 
+  selectionAnimation: {fileID: 0}
+  selectionSound: {fileID: 0}
+  deathSound: {fileID: 0}
+  height:
+    _serializedValue: 0
+  age: 0
+  bloodType: Unknown
+  lifePoints: 1000
+  characterPrefabStorage: 0
+  characterPrefab: {fileID: 6211039773058484315, guid: bd2c0c304b2ec054c90c822b45f3380e, type: 3}
+  prefabResourcePath: 
+  alternativeCostumes: []
+  initialRotation:
+    x:
+      _serializedValue: 0
+    y:
+      _serializedValue: 0
+    z:
+      _serializedValue: 0
+    w:
+      _serializedValue: 4294967296
+  initialScale:
+    x:
+      _serializedValue: 17179869184
+    y:
+      _serializedValue: 17179869184
+    z:
+      _serializedValue: 17179869184
+  physics:
+    physicsOverride: 0
+    _moveForwardSpeed:
+      _serializedValue: 34359738368
+    _moveBackSpeed:
+      _serializedValue: 25769803776
+    _moveSidewaysSpeed:
+      _serializedValue: 25769803776
+    highMovingFriction: 1
+    _friction:
+      _serializedValue: 128849018880
+    _horizontalMovementDelay:
+      _serializedValue: 0
+    mDamageToggle: 0
+    applyOnBlockDamage: 1
+    _moveDamageMultiplier:
+      _serializedValue: 4294967296
+    _damageTakenMultiplier:
+      _serializedValue: 4294967296
+    mDamageExceptionsToggle: 0
+    moveDamageExceptions: []
+    mStunToggle: 0
+    applyOnBlockStun: 1
+    _moveStunMultiplier:
+      _serializedValue: 4294967296
+    mStunExceptionsToggle: 0
+    moveStunExceptions: []
+    mGaugeModifiersToggle: 0
+    gaugeModifiers: []
+    changeStanceOnNewRound: 0
+    newStance: 0
+    _executionTiming:
+      _serializedValue: 1288490188
+    possibleAirMoves: 1
+    canJump: 1
+    pressureSensitiveJump: 0
+    _jumpForce:
+      _serializedValue: 107374182400
+    _minJumpForce:
+      _serializedValue: 128849018880
+    minJumpDelay: 4
+    _jumpDistance:
+      _serializedValue: 34359738368
+    _jumpBackDistance:
+      _serializedValue: 34359738368
+    multiJumps: 1
+    _weight:
+      _serializedValue: 751619276800
+    jumpDelay: 5
+    landingDelay: 7
+    _groundCollisionMass:
+      _serializedValue: 8589934592
+  headLook:
+    enabled: 0
+    segments: []
+    nonAffectedJoints: []
+    target: 1
+    effect: 1
+    overrideAnimation: 1
+    disableOnHit: 1
+  customControls:
+    overrideControlFreak: 0
+    controlFreak2Prefab: {fileID: 0}
+    zAxisMovement: 0
+    disableJump: 0
+    disableCrouch: 0
+    jumpButton: 2
+    crouchButton: 3
+  gaugeOptions:
+  - initialValue:
+      _serializedValue: 0
+    maxValue:
+      _serializedValue: 429496729600
+    maxPercentage:
+      _serializedValue: 429496729600
+    minPercentage:
+      _serializedValue: 0
+    meterState: 0
+    actionDelay:
+      _serializedValue: 12884901888
+    flowSpeed:
+      _serializedValue: 42949672960
+    meterStatuses: []
+    gaugeId: 0
+    description: 
+    visible: 1
+    resetEveryRound: 0
+    resetOnlyIfActiveGOT: 0
+  _executionTiming:
+    _serializedValue: 1288490188
+  possibleAirMoves: 1
+  _blendingTime:
+    _serializedValue: 429496736
+  animationType: 1
+  avatar: {fileID: 9000000, guid: 65609ebe370c36048aacd6935f2aff9b, type: 3}
+  useScaleFlip: 0
+  applyRootMotion: 0
+  animationFlow: 0
+  useAnimationMaps: 0
+  normalizeAnimationFrames: 0
+  moveSetReferences:
+  - storageType: 0
+    reference: {fileID: 11400000, guid: 0651e8c54a4144147a0fe4e784c0feb6, type: 2}
+    resourcePath: 
+  aiInstructionsSet:
+  - aiInfo: {fileID: 11400000, guid: a7ae757e249c795408f54543437cc8e6, type: 2}
+    behavior: 3

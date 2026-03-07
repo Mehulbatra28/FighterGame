@@ -173,8 +173,8 @@ MonoBehaviour:
           possibleStagesIndexes: 00000000
         showOpponentsInEditor: 1
       showStoryInEditor: 1
-    selectableCharactersInStoryMode: 0100000000000000020000000300000004000000050000000600000006000000
-    selectableCharactersInVersusMode: 0000000001000000020000000300000004000000050000000600000006000000
+    selectableCharactersInStoryMode: 010000000000000002000000030000000400000005000000060000000600000007000000
+    selectableCharactersInVersusMode: 000000000100000002000000030000000400000005000000060000000600000007000000
     characterStories:
       _keys: 000000000100000002000000030000000400000005000000
       _values:
@@ -1255,6 +1255,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: ac6ffbd93fffdbb47a2a75f1f84ecd37, type: 2}
   - {fileID: 11400000, guid: 5d6dc227d62e62a40af291dbbd4c5276, type: 2}
   - {fileID: 11400000, guid: 41d0bc4b94f6f1d45b35cb50bf532e80, type: 2}
+  - {fileID: 11400000, guid: 992cfc71c251e354d801764776d0835f, type: 2}
   teamModes:
   - modeName: Tag Battle (DBZF\Marvel) - 2D 3v3 Tag Team
     teams:
