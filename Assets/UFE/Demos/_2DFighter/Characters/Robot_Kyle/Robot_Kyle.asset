@@ -16,9 +16,9 @@ MonoBehaviour:
   fileId: 11400000
   version: 2.7.0
   gameplayType: 0
-  profilePictureSmall: {fileID: 2800000, guid: 482c02beb7d257d41821a2f63c89b2fd, type: 3}
+  profilePictureSmall: {fileID: 2800000, guid: 76651d0a5cdf171489f761a9d6c44265, type: 3}
   usePicAsIcon: 1
-  profilePictureBig: {fileID: 2800000, guid: e6f43d0a029116142b97009a6f46de43, type: 3}
+  profilePictureBig: {fileID: 2800000, guid: 5ca6def15a7f3ee468bb80f7f9a65e52, type: 3}
   characterName: Robot Kyle
   gender: 1
   characterDescription: 'Project: Fighter 2D

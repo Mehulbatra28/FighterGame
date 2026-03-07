@@ -16,9 +16,9 @@ MonoBehaviour:
   fileId: 11400000
   version: 2.7.0
   gameplayType: 0
-  profilePictureSmall: {fileID: 2800000, guid: 5c092019cab0a6c4285bd4f7b82c0363, type: 3}
+  profilePictureSmall: {fileID: 2800000, guid: 4180d2c59b3d8bb4784f7bfbada0373b, type: 3}
   usePicAsIcon: 1
-  profilePictureBig: {fileID: 2800000, guid: f212ee23e50b2bb4db9a255af53b3177, type: 3}
+  profilePictureBig: {fileID: 2800000, guid: 2c5df3fe1814e43459e5d6d8a4e80ead, type: 3}
   characterName: Mecanim Bot
   gender: 2
   characterDescription: 'Project: Fighter 2D

@@ -16,9 +16,9 @@ MonoBehaviour:
   fileId: 11400000
   version: 2.7.0
   gameplayType: 0
-  profilePictureSmall: {fileID: 2800000, guid: b278c1876f97f2f4a81ed110d6a4903e, type: 3}
+  profilePictureSmall: {fileID: 2800000, guid: 1baf582e0b423754bad6f604cebe2ef6, type: 3}
   usePicAsIcon: 1
-  profilePictureBig: {fileID: 2800000, guid: 344219c7bdd716c4aa932f46c8edbd6c, type: 3}
+  profilePictureBig: {fileID: 2800000, guid: 0f66ea251c15a834cbb1d2e5f7907213, type: 3}
   characterName: Ethan
   gender: 1
   characterDescription: 'Project: Fighter 2D

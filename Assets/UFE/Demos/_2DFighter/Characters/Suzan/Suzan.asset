@@ -16,9 +16,9 @@ MonoBehaviour:
   fileId: 11400000
   version: 2.7.0
   gameplayType: 0
-  profilePictureSmall: {fileID: 2800000, guid: c1b108cd36b485a4b947bbc7edbdb828, type: 3}
+  profilePictureSmall: {fileID: 2800000, guid: 7d3d218ce35d4f6478a67fe806883dbf, type: 3}
   usePicAsIcon: 1
-  profilePictureBig: {fileID: 2800000, guid: d097cb449622e5f478e5fe040a2b8a00, type: 3}
+  profilePictureBig: {fileID: 2800000, guid: 6878d72271233d846aec47fdeddfee5f, type: 3}
   characterName: Suzan
   gender: 2
   characterDescription: 'Project: Fighter 2D
